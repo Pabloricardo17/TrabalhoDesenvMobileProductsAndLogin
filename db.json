@@ -1,0 +1,36 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Produto Exemplo",
+      "price": 29.99,
+      "description": "Descrição do produto exemplo"
+    },
+    {
+      "name": "Pasta de dente",
+      "price": 85,
+      "description": "Teste",
+      "id": "b070"
+    },
+    {
+      "id": "7a7a",
+      "name": "Escova de dente",
+      "price": 85,
+      "description": ""
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Usuário Exemplo",
+      "email": "usuario@exemplo.com",
+      "phone": "(11) 99999-9999"
+    },
+    {
+      "id": "0665",
+      "name": "Pablo",
+      "email": "pablo.ricardo1701@gmail.com",
+      "phone": ""
+    }
+  ]
+}
